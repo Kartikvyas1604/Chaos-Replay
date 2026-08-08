@@ -248,6 +248,10 @@ export default function Home() {
               <div className="text-xs text-zinc-600 dark:text-zinc-300">Auto formatting</div>
             </div>
           </div>
+          <div className="mt-4 rounded-md bg-blue-50 p-3 dark:bg-blue-900/30">
+            <div className="text-sm font-medium text-blue-700 dark:text-blue-300">Status: 🚀 Building complete project</div>
+            <div className="text-xs text-blue-600 dark:text-blue-400">15/15 commits created</div>
+          </div>
         </div>
         <div className="w-full max-w-xl rounded-lg border border-zinc-200 bg-white p-6 shadow-sm dark:border-zinc-800 dark:bg-zinc-900">
           <h3 className="mb-4 text-lg font-semibold text-zinc-900 dark:text-zinc-100">Additional Components</h3>
