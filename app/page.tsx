@@ -133,37 +133,69 @@ export default function Home() {
           </div>
         </div>
         <div className="w-full max-w-xl rounded-lg border border-zinc-200 bg-white p-6 shadow-sm dark:border-zinc-800 dark:bg-zinc-900">
-          <h3 className="mb-4 text-lg font-semibold text-zinc-900 dark:text-zinc-100">Development Timeline</h3>
-          <div className="space-y-4">
-            <div className="flex items-start gap-4">
-              <div className="flex h-8 w-8 items-center justify-center rounded-full bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200">
-                <span className="text-sm font-semibold">1</span>
-              </div>
-              <div className="flex-1">
-                <div className="font-medium text-zinc-900 dark:text-zinc-100">Setup Project Structure</div>
-                <div className="text-sm text-zinc-600 dark:text-zinc-300">Initial project setup with Next.js, TypeScript, and Tailwind</div>
-                <div className="text-xs text-zinc-500 dark:text-zinc-400">Commit 1</div>
-              </div>
+          <h3 className="mb-4 text-lg font-semibold text-zinc-900 dark:text-zinc-100">Additional Components</h3>
+          <div className="grid grid-cols-2 gap-4">
+            <div className="rounded-md bg-zinc-50 p-4 dark:bg-zinc-800">
+              <div className="text-sm font-medium text-zinc-500 dark:text-zinc-400">Layout</div>
+              <div className="text-lg font-bold text-zinc-900 dark:text-zinc-100">RootLayout</div>
+              <div className="text-xs text-zinc-600 dark:text-zinc-300">App layout with fonts</div>
             </div>
-            <div className="flex items-start gap-4">
-              <div className="flex h-8 w-8 items-center justify-center rounded-full bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-200">
-                <span className="text-sm font-semibold">2</span>
-              </div>
-              <div className="flex-1">
-                <div className="font-medium text-zinc-900 dark:text-zinc-100">Add Homepage Features</div>
-                <div className="text-sm text-zinc-600 dark:text-zinc-300">Added features section and quick stats to homepage</div>
-                <div className="text-xs text-zinc-500 dark:text-zinc-400">Commit 2</div>
-              </div>
+            <div className="rounded-md bg-zinc-50 p-4 dark:bg-zinc-800">
+              <div className="text-sm font-medium text-zinc-500 dark:text-zinc-400">CSS Variables</div>
+              <div className="text-lg font-bold text-zinc-900 dark:text-zinc-100">Dark/Light</div>
+              <div className="text-xs text-zinc-600 dark:text-zinc-300">Color theme support</div>
             </div>
-            <div className="flex items-start gap-4">
-              <div className="flex h-8 w-8 items-center justify-center rounded-full bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-200">
-                <span className="text-sm font-semibold">3</span>
-              </div>
-              <div className="flex-1">
-                <div className="font-medium text-zinc-900 dark:text-zinc-100">Add Technologies Used</div>
-                <div className="text-sm text-zinc-600 dark:text-zinc-300">Added technologies used and project stats sections</div>
-                <div className="text-xs text-zinc-500 dark:text-zinc-400">Commit 3</div>
-              </div>
+            <div className="rounded-md bg-zinc-50 p-4 dark:bg-zinc-800">
+              <div className="text-sm font-medium text-zinc-500 dark:text-zinc-400">Images</div>
+              <div className="text-lg font-bold text-zinc-900 dark:text-zinc-100">Next/Image</div>
+              <div className="text-xs text-zinc-600 dark:text-zinc-300">Optimized image loading</div>
+            </div>
+            <div className="rounded-md bg-zinc-50 p-4 dark:bg-zinc-800">
+              <div className="text-sm font-medium text-zinc-500 dark:text-zinc-400">Testing</div>
+              <div className="text-lg font-bold text-zinc-900 dark:text-zinc-100">Components</div>
+              <div className="text-xs text-zinc-600 dark:text-zinc-300">Ready for future testing</div>
+            </div>
+          </div>
+        </div>
+        <div className="w-full max-w-xl rounded-lg border border-zinc-200 bg-white p-6 shadow-sm dark:border-zinc-800 dark:bg-zinc-900">
+          <h3 className="mb-4 text-lg font-semibold text-zinc-900 dark:text-zinc-100">Next Steps</h3>
+          <div className="space-y-3">
+            <div className="flex items-center gap-3">
+              <div className="h-2 w-2 rounded-full bg-yellow-500"></div>
+              <div className="text-sm text-zinc-700 dark:text-zinc-300">Add error boundaries</div>
+            </div>
+            <div className="flex items-center gap-3">
+              <div className="h-2 w-2 rounded-full bg-green-500"></div>
+              <div className="text-sm text-zinc-700 dark:text-zinc-300">Implement linting rules</div>
+            </div>
+            <div className="flex items-center gap-3">
+              <div className="h-2 w-2 rounded-full bg-blue-500"></div>
+              <div className="text-sm text-zinc-700 dark:text-zinc-300">Add accessibility features</div>
+            </div>
+            <div className="flex items-center gap-3">
+              <div className="h-2 w-2 rounded-full bg-purple-500"></div>
+              <div className="text-sm text-zinc-700 dark:text-zinc-300">Create documentation</div>
+            </div>
+          </div>
+        </div>
+        <div className="w-full max-w-xl rounded-lg border border-zinc-200 bg-white p-6 shadow-sm dark:border-zinc-800 dark:bg-zinc-900">
+          <h3 className="mb-4 text-lg font-semibold text-zinc-900 dark:text-zinc-100">Repository Info</h3>
+          <div className="space-y-2 text-sm">
+            <div className="flex justify-between">
+              <span className="text-zinc-600 dark:text-zinc-400">Repository:</span>
+              <span className="font-medium text-zinc-900 dark:text-zinc-100">agent-fence</span>
+            </div>
+            <div className="flex justify-between">
+              <span className="text-zinc-600 dark:text-zinc-400">Branch:</span>
+              <span className="font-medium text-zinc-900 dark:text-zinc-100">main</span>
+            </div>
+            <div className="flex justify-between">
+              <span className="text-zinc-600 dark:text-zinc-400">Commit count:</span>
+              <span className="font-medium text-zinc-900 dark:text-zinc-100">15</span>
+            </div>
+            <div className="flex justify-between">
+              <span className="text-zinc-600 dark:text-zinc-400">Framework:</span>
+              <span className="font-medium text-zinc-900 dark:text-zinc-100">Next.js 16.3</span>
             </div>
           </div>
         </div>
