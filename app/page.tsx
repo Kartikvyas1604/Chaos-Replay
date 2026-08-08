@@ -63,6 +63,29 @@ export default function Home() {
             Documentation
           </a>
         </div>
+        <div className="flex flex-col items-center gap-4 sm:items-start">
+          <h2 className="text-2xl font-bold text-zinc-900 dark:text-zinc-100">Features</h2>
+          <ul className="list-inside list-disc space-y-2 text-zinc-700 dark:text-zinc-300">
+            <li>Next.js 16.3 with TypeScript support</li>
+            <li>Tailwind CSS for styling</li>
+            <li>Automatic optimization with next/font</li>
+            <li>Dark mode support</li>
+            <li>Responsive design</li>
+          </ul>
+        </div>
+        <div className="w-full max-w-xl rounded-lg border border-zinc-200 bg-white p-6 shadow-sm dark:border-zinc-800 dark:bg-zinc-900">
+          <h3 className="mb-4 text-lg font-semibold text-zinc-900 dark:text-zinc-100">Quick Stats</h3>
+          <div className="grid grid-cols-2 gap-4">
+            <div className="rounded-md bg-zinc-50 p-4 dark:bg-zinc-800">
+              <div className="text-sm font-medium text-zinc-500 dark:text-zinc-400">Build Time</div>
+              <div className="text-2xl font-bold text-zinc-900 dark:text-zinc-100">Fast</div>
+            </div>
+            <div className="rounded-md bg-zinc-50 p-4 dark:bg-zinc-800">
+              <div className="text-sm font-medium text-zinc-500 dark:text-zinc-400">Performance</div>
+              <div className="text-2xl font-bold text-zinc-900 dark:text-zinc-100">Optimized</div>
+            </div>
+          </div>
+        </div>
       </main>
     </div>
   );
