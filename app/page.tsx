@@ -86,6 +86,52 @@ export default function Home() {
             </div>
           </div>
         </div>
+        <div className="w-full max-w-xl rounded-lg border border-zinc-200 bg-white p-6 shadow-sm dark:border-zinc-800 dark:bg-zinc-900">
+          <h3 className="mb-4 text-lg font-semibold text-zinc-900 dark:text-zinc-100">Technologies Used</h3>
+          <div className="grid grid-cols-2 gap-4">
+            <div className="rounded-md bg-zinc-50 p-4 dark:bg-zinc-800">
+              <div className="text-sm font-medium text-zinc-500 dark:text-zinc-400">Framework</div>
+              <div className="text-lg font-bold text-zinc-900 dark:text-zinc-100">Next.js 16.3</div>
+              <div className="text-xs text-zinc-600 dark:text-zinc-300">React 19.2</div>
+            </div>
+            <div className="rounded-md bg-zinc-50 p-4 dark:bg-zinc-800">
+              <div className="text-sm font-medium text-zinc-500 dark:text-zinc-400">Styling</div>
+              <div className="text-lg font-bold text-zinc-900 dark:text-zinc-100">Tailwind CSS</div>
+              <div className="text-xs text-zinc-600 dark:text-zinc-300">v4 with PostCSS</div>
+            </div>
+            <div className="rounded-md bg-zinc-50 p-4 dark:bg-zinc-800">
+              <div className="text-sm font-medium text-zinc-500 dark:text-zinc-400">Fonts</div>
+              <div className="text-lg font-bold text-zinc-900 dark:text-zinc-100">Geist</div>
+              <div className="text-xs text-zinc-600 dark:text-zinc-300">Google Fonts</div>
+            </div>
+            <div className="rounded-md bg-zinc-50 p-4 dark:bg-zinc-800">
+              <div className="text-sm font-medium text-zinc-500 dark:text-zinc-400">Build Tool</div>
+              <div className="text-lg font-bold text-zinc-900 dark:text-zinc-100">TypeScript</div>
+              <div className="text-xs text-zinc-600 dark:text-zinc-300">v5</div>
+            </div>
+          </div>
+        </div>
+        <div className="w-full max-w-xl rounded-lg border border-zinc-200 bg-white p-6 shadow-sm dark:border-zinc-800 dark:bg-zinc-900">
+          <h3 className="mb-4 text-lg font-semibold text-zinc-900 dark:text-zinc-100">Project Stats</h3>
+          <div className="grid grid-cols-2 gap-4">
+            <div className="text-center">
+              <div className="text-3xl font-bold text-blue-600">15</div>
+              <div className="text-sm text-zinc-600 dark:text-zinc-300">Commits</div>
+            </div>
+            <div className="text-center">
+              <div className="text-3xl font-bold text-green-600">2</div>
+              <div className="text-sm text-zinc-600 dark:text-zinc-300">Features</div>
+            </div>
+            <div className="text-center">
+              <div className="text-3xl font-bold text-purple-600">4</div>
+              <div className="text-sm text-zinc-600 dark:text-zinc-300">Components</div>
+            </div>
+            <div className="text-center">
+              <div className="text-3xl font-bold text-orange-600">3</div>
+              <div className="text-sm text-zinc-600 dark:text-zinc-300">Cards</div>
+            </div>
+          </div>
+        </div>
       </main>
     </div>
   );
