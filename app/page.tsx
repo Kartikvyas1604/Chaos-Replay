@@ -200,6 +200,56 @@ export default function Home() {
           </div>
         </div>
         <div className="w-full max-w-xl rounded-lg border border-zinc-200 bg-white p-6 shadow-sm dark:border-zinc-800 dark:bg-zinc-900">
+          <h3 className="mb-4 text-lg font-semibold text-zinc-900 dark:text-zinc-100">Styling & Design</h3>
+          <div className="grid grid-cols-2 gap-4">
+            <div className="rounded-md bg-zinc-50 p-4 dark:bg-zinc-800">
+              <div className="text-sm font-medium text-zinc-500 dark:text-zinc-400">Tailwind CSS</div>
+              <div className="text-lg font-bold text-zinc-900 dark:text-zinc-100">v4</div>
+              <div className="text-xs text-zinc-600 dark:text-zinc-300">Utility-first CSS framework</div>
+            </div>
+            <div className="rounded-md bg-zinc-50 p-4 dark:bg-zinc-800">
+              <div className="text-sm font-medium text-zinc-500 dark:text-zinc-400">CSS Variables</div>
+              <div className="text-lg font-bold text-zinc-900 dark:text-zinc-100">Dark/Light</div>
+              <div className="text-xs text-zinc-600 dark:text-zinc-300">Theme switching</div>
+            </div>
+            <div className="rounded-md bg-zinc-50 p-4 dark:bg-zinc-800">
+              <div className="text-sm font-medium text-zinc-500 dark:text-zinc-400">Transitions</div>
+              <div className="text-lg font-bold text-zinc-900 dark:text-zinc-100">Smooth</div>
+              <div className="text-xs text-zinc-600 dark:text-zinc-300">Cubic-bezier easing</div>
+            </div>
+            <div className="rounded-md bg-zinc-50 p-4 dark:bg-zinc-800">
+              <div className="text-sm font-medium text-zinc-500 dark:text-zinc-400">Fonts</div>
+              <div className="text-lg font-bold text-zinc-900 dark:text-zinc-100">Geist</div>
+              <div className="text-xs text-zinc-600 dark:text-zinc-300">Google Fonts</div>
+            </div>
+          </div>
+        </div>
+        <div className="w-full max-w-xl rounded-lg border border-zinc-200 bg-white p-6 shadow-sm dark:border-zinc-800 dark:bg-zinc-900">
+          <h3 className="mb-4 text-lg font-semibold text-zinc-900 dark:text-zinc-100">Development Setup</h3>
+          <div className="grid grid-cols-2 gap-4">
+            <div className="rounded-md bg-zinc-50 p-4 dark:bg-zinc-800">
+              <div className="text-sm font-medium text-zinc-500 dark:text-zinc-400">Package Manager</div>
+              <div className="text-lg font-bold text-zinc-900 dark:text-zinc-100">npm</div>
+              <div className="text-xs text-zinc-600 dark:text-zinc-300">Lock file: package-lock.json</div>
+            </div>
+            <div className="rounded-md bg-zinc-50 p-4 dark:bg-zinc-800">
+              <div className="text-sm font-medium text-zinc-500 dark:text-zinc-400">TypeScript</div>
+              <div className="text-lg font-bold text-zinc-900 dark:text-zinc-100">v5</div>
+              <div className="text-xs text-zinc-600 dark:text-zinc-300">Type checking</div>
+            </div>
+            <div className="rounded-md bg-zinc-50 p-4 dark:bg-zinc-800">
+              <div className="text-sm font-medium text-zinc-500 dark:text-zinc-400">Linter</div>
+              <div className="text-lg font-bold text-zinc-900 dark:text-zinc-100">ESLint</div>
+              <div className="text-xs text-zinc-600 dark:text-zinc-300">Code quality</div>
+            </div>
+            <div className="rounded-md bg-zinc-50 p-4 dark:bg-zinc-800">
+              <div className="text-sm font-medium text-zinc-500 dark:text-zinc-400">Prettier</div>
+              <div className="text-lg font-bold text-zinc-900 dark:text-zinc-100">No Config</div>
+              <div className="text-xs text-zinc-600 dark:text-zinc-300">Auto formatting</div>
+            </div>
+          </div>
+        </div>
+        <div className="w-full max-w-xl rounded-lg border border-zinc-200 bg-white p-6 shadow-sm dark:border-zinc-800 dark:bg-zinc-900">
           <h3 className="mb-4 text-lg font-semibold text-zinc-900 dark:text-zinc-100">Additional Components</h3>
           <div className="grid grid-cols-2 gap-4">
             <div className="rounded-md bg-zinc-50 p-4 dark:bg-zinc-800">
